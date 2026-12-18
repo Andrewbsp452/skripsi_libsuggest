@@ -77,7 +77,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       <input class="form-input" id="password" name="password" type="password" autocomplete="current-password" required>
       <button class="btn btn-primary auth-submit" type="submit">Masuk</button>
     </form>
-    <p class="auth-footer">Belum punya akun pengusul? <a href="register.php">Daftar di sini</a></p>
+    <p class="auth-footer">Belum punya akun? <a href="register.php">Daftar sebagai pengusul atau admin</a></p>
   </main>
 </body>
 </html>

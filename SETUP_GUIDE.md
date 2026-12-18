@@ -8,6 +8,10 @@ Pengguna dapat mengusulkan buku secara manual setelah pencarian tidak menemukan 
 
 Jika database sudah terpasang, jalankan **sekali** file `config/migration_standarisasi_usulan.sql` melalui tab SQL di phpMyAdmin pada database `db_libsuggest`. Untuk database baru, gunakan `config/schema.sql` yang sudah mencakup perubahan ini dan jangan jalankan migrasi tersebut lagi.
 
+### 📚 Katalog Dashboard dan Masa Tampil
+
+Dashboard menampilkan katalog buku berstatus **Dibeli** dan **Ditolak** pada panel samping. Item tersebut hanya tampil selama enam bulan sejak status usulan terakhir diperbarui, lalu otomatis tidak lagi ditampilkan pada dashboard. Data buku dan usulan tidak dihapus, sehingga buku tetap tersedia di pencarian dan riwayat.
+
 ### 🔐 Login Lokal dan Chat Keberatan
 
 Untuk database lama, jalankan `config/migration_standarisasi_usulan.sql` terlebih dahulu jika belum pernah dijalankan, lalu jalankan `config/migration_local_auth_chat.sql`. Masing-masing migrasi dijalankan sekali. Pada database baru, gunakan `config/schema.sql` saja.
